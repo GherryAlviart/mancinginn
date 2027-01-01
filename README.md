@@ -83,10 +83,9 @@ Configure the required environment variables for the backend database connection
 
 ## Credits & Project Context
 
-Mancinginn was developed collaboratively as a university course project. This repository contains a copy of the latest project iteration from [muhiban12/AppMancing](https://github.com/muhiban12/AppMancing), whose latest source commit is dated **January 7, 2026**.
+Mancinginn is a collaborative university project developed as part of a team assignment. This repository showcases the latest version of the project, originally maintained in [muhiban12/AppMancing](https://github.com/muhiban12/AppMancing).
 
-The project is shared here for portfolio documentation. Contributions should be attributed to the respective team members.
-
+The project is featured in this repository as part of my academic portfolio, with recognition of the collaborative work and contributions of all team members.
 ---
 
 **Mancinginn** — a digital space for anglers and fishing-spot communities.
