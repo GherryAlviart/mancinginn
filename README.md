@@ -2,13 +2,11 @@
 
 Mancinginn is a collaborative academic project focused on the fishing community. It is designed to connect anglers with fishing spots, support fishing-spot operators, and provide features for booking, events, and community interaction.
 
-> **Project provenance:** This repository documents a copy of the latest project iteration found in [muhiban12/AppMancing](https://github.com/muhiban12/AppMancing). The original repository's latest commit is dated **January 7, 2026**, later than the latest commits found in `pancingin-web` and `PancinginWeb2` (November 25, 2025). This is a collaborative project; contributions should be attributed to the respective team members.
-
 ## Project Overview
 
 The codebase contains a mobile application and a backend API.
 
-### Main capabilities found in the source code
+### Main Capabilities
 
 - **Fishing spot discovery:** browse, search, view details, and find nearby fishing spots.
 - **Spot management:** fishing-spot owners can submit and manage spots, including location, operating hours, pricing, seats, and facilities.
@@ -83,14 +81,11 @@ npm run dev
 
 Configure the required environment variables for the backend database connection, authentication, and other services before running it. Do not commit credentials or private environment files to Git.
 
-## Academic Project
+## Credits & Project Context
 
-This project was developed collaboratively as a university course project. The repository is shared here as part of a personal technical portfolio; individual contributions should be described accurately and credited to the team.
+Mancinginn was developed collaboratively as a university course project. This repository contains a copy of the latest project iteration from [muhiban12/AppMancing](https://github.com/muhiban12/AppMancing), whose latest source commit is dated **January 7, 2026**.
 
-## Original Project Source
-
-- [AppMancing — original repository](https://github.com/muhiban12/AppMancing)
-- [Latest source commit (January 7, 2026)](https://github.com/muhiban12/AppMancing/commit/857702fbd4aa5b530e952414ab29dc28fa40e1dd)
+The project is shared here for portfolio documentation. Contributions should be attributed to the respective team members.
 
 ---
 
